@@ -1,0 +1,178 @@
+============================================================
+  YOLOv8 Evaluation Report (COCO-style mAP) - ONNX CPU
+============================================================
+  Date:            2026-12-17 22:14:33
+  Runtime/backend: ONNX CPU (onnxruntime 1.26.0, CPUExecutionProvider)
+  Dataset:         v2_external_test_s032/images
+  Labels:          v2_external_test_s032/labels
+  Model:           /home/radxa/src/yolov8_inference_dragon_q6a/inference_cpu_python/best_int8.onnx
+  Input:           1x3x640x640
+  Outputs:         ['output0']
+  Images:          118
+  GT boxes:        61
+  Predictions:     218
+  Conf: 0.001   NMS IoU: 0.70   Classes: 1   Max det: 300
+  Warm-up images:  5 (excluded from timing, kept in accuracy)
+------------------------------------------------------------
+  mAP@0.5          0.6404
+  mAP@0.5:0.95     0.1868
+  Precision        0.6133
+  Recall           0.7541
+  F1-score         0.6765
+  Best conf        0.222   (operating point of P/R/F1)
+------------------------------------------------------------
+  AP per IoU threshold:
+    IoU      AP
+    0.50    0.6404
+    0.55    0.4986
+    0.60    0.4155
+    0.65    0.1664
+    0.70    0.0827
+    0.75    0.0386
+    0.80    0.0199
+    0.85    0.0060
+    0.90    0.0000
+    0.95    0.0000
+------------------------------------------------------------
+  Per class:
+    Class              Img    GT    AP50    AP50-95   Prec    Rec     F1
+    class_0            59    61   0.6404   0.1868   0.6133  0.7541  0.6765
+------------------------------------------------------------
+  Timing (warm-up excluded; std = population stddev):
+    Images timed:      113
+    Total:             6.902 s   (17.1 images/s, 118 images)
+                        mean       std       min       max
+    preprocess  (ms)    1.954     0.204     1.737     2.740
+    ONNX inference(ms)  47.081     2.994    44.095    55.717
+    postprocess (ms)    0.362     0.074     0.190     0.654
+    total       (ms)   49.397     3.020    46.281    58.366
+------------------------------------------------------------
+  Files: results32/int8/predictions.csv
+         results32/int8/image_sizes.csv
+         results32/int8/eval_config.csv
+         results32/int8/evaluated_images.txt
+------------------------------------------------------------
+  Evaluated image files:
+    P6G_T000001_test_negative_context.png
+    P6G_T000002_test_negative_context.png
+    P6G_T000003_test_negative_context.png
+    P6G_T000004_test_negative_context.png
+    P6G_T000005_test_negative_context.png
+    P6G_T000006_test_negative_context.png
+    P6G_T000007_test_negative_context.png
+    P6G_T000008_test_negative_context.png
+    P6G_T000009_test_negative_context.png
+    P6G_T000010_test_negative_context.png
+    P6G_T000011_test_negative_context.png
+    P6G_T000012_test_negative_context.png
+    P6G_T000013_test_negative_context.png
+    P6G_T000014_test_negative_context.png
+    P6G_T000015_test_negative_context.png
+    P6G_T000016_test_negative_context.png
+    P6G_T000017_test_negative_context.png
+    P6G_T000018_test_negative_context.png
+    P6G_T000019_test_negative_context.png
+    P6G_T000020_test_negative_context.png
+    P6G_T000021_test_negative_context.png
+    P6G_T000022_test_negative_context.png
+    P6G_T000023_test_negative_context.png
+    P6G_T000024_test_negative_context.png
+    P6G_T000025_test_negative_context.png
+    P6G_T000026_test_negative_context.png
+    P6G_T000027_test_negative_context.png
+    P6G_T000028_test_negative_context.png
+    P6G_T000029_test_negative_context.png
+    P6G_T000030_test_negative_context.png
+    P6G_T000031_test_negative_context.png
+    P6G_T000032_test_negative_context.png
+    P6G_T000033_test_negative_context.png
+    P6G_T000034_test_negative_context.png
+    P6G_T000035_test_negative_context.png
+    P6G_T000036_test_negative_context.png
+    P6G_T000037_test_negative_context.png
+    P6G_T000038_test_negative_context.png
+    P6G_T000039_test_negative_context.png
+    P6G_T000040_test_negative_context.png
+    P6G_T000041_test_negative_context.png
+    P6G_T000042_test_negative_context.png
+    P6G_T000043_test_negative_context.png
+    P6G_T000044_test_negative_context.png
+    P6G_T000045_test_negative_context.png
+    P6G_T000046_test_negative_context.png
+    P6G_T000047_test_negative_context.png
+    P6G_T000048_test_negative_context.png
+    P6G_T000049_test_negative_context.png
+    P6G_T000050_test_negative_context.png
+    P6G_T000051_test_negative_context.png
+    P6G_T000052_test_negative_context.png
+    P6G_T000053_test_negative_context.png
+    P6G_T000054_test_negative_context.png
+    P6G_T000055_test_negative_context.png
+    P6G_T000056_test_negative_context.png
+    P6G_T000057_test_negative_context.png
+    P6G_T000058_test_negative_context.png
+    P6G_T000059_test_negative_context.png
+    P6G_T000060_test_positive_context.png
+    P6G_T000061_test_positive_context.png
+    P6G_T000062_test_positive_context.png
+    P6G_T000063_test_positive_context.png
+    P6G_T000064_test_positive_context.png
+    P6G_T000065_test_positive_context.png
+    P6G_T000066_test_positive_context.png
+    P6G_T000067_test_positive_context.png
+    P6G_T000068_test_positive_context.png
+    P6G_T000069_test_positive_context.png
+    P6G_T000070_test_positive_context.png
+    P6G_T000071_test_positive_context.png
+    P6G_T000072_test_positive_context.png
+    P6G_T000073_test_positive_context.png
+    P6G_T000074_test_positive_context.png
+    P6G_T000075_test_positive_context.png
+    P6G_T000076_test_positive_context.png
+    P6G_T000077_test_positive_context.png
+    P6G_T000078_test_positive_context.png
+    P6G_T000079_test_positive_context.png
+    P6G_T000080_test_positive_context.png
+    P6G_T000081_test_positive_context.png
+    P6G_T000082_test_positive_context.png
+    P6G_T000083_test_positive_context.png
+    P6G_T000084_test_positive_context.png
+    P6G_T000085_test_positive_context.png
+    P6G_T000086_test_positive_context.png
+    P6G_T000087_test_positive_context.png
+    P6G_T000088_test_positive_context.png
+    P6G_T000089_test_positive_context.png
+    P6G_T000090_test_positive_context.png
+    P6G_T000091_test_positive_context.png
+    P6G_T000092_test_positive_context.png
+    P6G_T000093_test_positive_context.png
+    P6G_T000094_test_positive_context.png
+    P6G_T000095_test_positive_context.png
+    P6G_T000096_test_positive_context.png
+    P6G_T000097_test_positive_context.png
+    P6G_T000098_test_positive_context.png
+    P6G_T000099_test_positive_context.png
+    P6G_T000100_test_positive_context.png
+    P6G_T000101_test_positive_context.png
+    P6G_T000102_test_positive_context.png
+    P6G_T000103_test_positive_context.png
+    P6G_T000104_test_positive_context.png
+    P6G_T000105_test_positive_context.png
+    P6G_T000106_test_positive_context.png
+    P6G_T000107_test_positive_context.png
+    P6G_T000108_test_positive_context.png
+    P6G_T000109_test_positive_context.png
+    P6G_T000110_test_positive_context.png
+    P6G_T000111_test_positive_context.png
+    P6G_T000112_test_positive_context.png
+    P6G_T000113_test_positive_context.png
+    P6G_T000114_test_positive_context.png
+    P6G_T000115_test_positive_context.png
+    P6G_T000116_test_positive_context.png
+    P6G_T000117_test_positive_context.png
+    P6G_T000118_test_positive_context.png
+============================================================
+
+
+model/runtime,number_of_images,ground_truth_boxes,predicted_boxes,mAP50,mAP50_95,precision,recall,F1,confidence_retention_threshold,nms_iou,max_det
+"ONNX CPU (onnxruntime 1.26.0, CPUExecutionProvider)",118,61,218,0.612601,0.168061,0.642230,0.735720,0.685804,0.0010,0.7000,300

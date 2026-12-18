@@ -1,0 +1,16 @@
+key,value
+model/runtime,"ONNX CPU (onnxruntime 1.26.0, CPUExecutionProvider)"
+model_path,/home/radxa/src/yolov8_inference_dragon_q6a/inference_cpu_python/best_int8.onnx
+runtime/backend,"ONNX CPU (onnxruntime 1.26.0, CPUExecutionProvider)"
+input_resolution,640x640
+num_classes,1
+num_images,118
+ground_truth_boxes,61
+predicted_boxes,218
+confidence_retention_threshold,0.0010
+nms_iou,0.7000
+max_det,300
+warmup_frames,5
+images_dir,v2_external_test_s032/images
+labels_dir,v2_external_test_s032/labels
+date,2026-12-17 22:14:33

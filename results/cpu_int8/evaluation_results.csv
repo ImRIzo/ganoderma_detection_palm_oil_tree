@@ -1,0 +1,2 @@
+model/runtime,number_of_images,ground_truth_boxes,predicted_boxes,mAP50,mAP50_95,precision,recall,F1,confidence_retention_threshold,nms_iou,max_det
+"ONNX CPU (onnxruntime 1.26.0, CPUExecutionProvider)",118,61,218,0.612601,0.168061,0.642230,0.735720,0.685804,0.0010,0.7000,300

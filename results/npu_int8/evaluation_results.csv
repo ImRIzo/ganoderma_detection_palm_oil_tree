@@ -1,0 +1,2 @@
+model/runtime,number_of_images,ground_truth_boxes,predicted_boxes,mAP50,mAP50_95,precision,recall,F1,confidence_retention_threshold,nms_iou,max_det
+INT8 QNN HTP NPU (QCS6490),118,61,201,0.595069,0.162174,0.676256,0.650689,0.663226,0.0010,0.7000,300

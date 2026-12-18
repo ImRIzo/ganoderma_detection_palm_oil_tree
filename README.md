@@ -70,7 +70,7 @@ evaluation at fixed 640 × 640 (`rect=False`), conf 0.001, IoU 0.70.
 python external_test/prepare_v2_test.py \
   --v2_images Ganoderma_UAV_RGB_Dataset_v2/images/test \
   --v2_coco   Ganoderma_UAV_RGB_Dataset_v2/annotations/instances_test.json \
-  --rf_root   data --out v2_external_test_s031 --scale 0.31
+  --rf_root   data --out v2_external_test_s031 --scale 0.32
 
 # 2) Evaluate (PyTorch or ONNX), saving predictions
 yolo val model=models/best.pt data=v2_external_test_s031/data_v2test.yaml imgsz=640 batch=1 \
@@ -80,6 +80,9 @@ yolo val model=models/best.pt data=v2_external_test_s031/data_v2test.yaml imgsz=
 # 3) 95% bootstrap CI (2,000 image-level resamples; Ultralytics 8.4 AP)
 python external_test/bootstrap_ci.py --data_dir v2_external_test_s031 \
   --pred_dir runs/detect/v2_results/s031_pt/labels
+  
+# 4) python fp_fn_analysis.py --images data/test/images --labels data/test/labels --preds results/test/predictions.csv
+# 5) python scale_factor.py --rf data/train/labels --v2 Ganoderma_UAV_RGB_Dataset_v2/annotations/instances_train.json
 ```
 
 Use `--scale 1.0` for the native-scale result, or other values (0.25–0.40) for the sensitivity analysis.
